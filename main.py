@@ -19,7 +19,7 @@ def main():
     valid_message = False
     message = ""
 
-    while(not valid_message):
+    while not valid_message:
         message = input("Unesite poruku: ")
         if len(message) < 256:
             valid_message = True
